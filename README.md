@@ -6,8 +6,10 @@
   </a>
   <a href="mailto:polattimuresmanur@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-
+  </a>
 </p>
+
+<p align="center"><b>Yapay zekâ güvenliği · LLM ajanları · uzaktan algılama</b></p>
 
 ---
 
@@ -15,19 +17,33 @@
 
 **Konya Teknik Üniversitesi'nde (KTÜN)** Yapay Zeka ve Makine Öğrenmesi Mühendisliği bölümünde okuyorum.
 
-İlgimi çeken şey modelin kendisi kadar, modelin işe yaradığı yer: uydu görüntüsünden tarlanın ne ektiğini
-çıkarmak, bir üniversitenin kendi sayfalarından doğru cevabı bulup getirmek, bunları insanların
-gerçekten kullandığı bir arayüze koymak. Bu yüzden hem model tarafını hem de uygulama tarafını —
-özellikle **Flutter** ile mobil — birlikte öğreniyorum.
+İlgimi çeken şey modelin kendisi kadar, modelin **güvenle** işe yaradığı yer: LLM'e giden kişisel
+veriyi maskelemek, gemi köprüsündeki ya da drone'daki yapay zekâyı dışarıdan gelen talimat
+enjeksiyonuna karşı denetlemek, uydu görüntüsünden tarlanın ne ektiğini çıkarmak ve bunları
+insanların gerçekten kullandığı araçlara dönüştürmek.
 
 - 🎓 **Bölüm:** Yapay Zeka ve Makine Öğrenmesi  — KTÜN
-- 🛰️ **Üzerinde çalıştığım:** Sentinel-2 uydu zaman serileriyle tarımsal ürün sınıflandırması ve model güvenilirliği analizi
-- 🤖 **Yan proje:** Türkçe RAG chatbotu — BM25 + retrieval ile üniversite içeriği üzerinde soru-cevap
-- 📱 **Mobil:** Flutter & Dart ile uçtan uca uygulama geliştirme
-- 🧠 **Şu anda öğrendiğim konular:** Derin öğrenme, bilgisayarlı görü, retrieval kalitesi ve model kalibrasyonu
+- 🛡️ **Odak:** LLM güvenliği — KVKK uyumlu veri maskeleme, talimat enjeksiyonu denetimi
+- 🔬 **Araştırma:** Dağılım kaymasında risk tetiklemeli seçici tahmin (TÜBİTAK 2209-A), görsel-dil modellerinde uzamsal çelişki tespiti
+- 🛰️ **Uzaktan algılama:** Sentinel-2 zaman serileriyle ürün sınıflandırması ve model güvenilirliği
+- 🤖 **Robotik:** ARC'27 LUPUS rover takımı — ArUco ve Mors okuma
+- 🧠 **Şu anda öğrendiğim konular:** LLM ajanları, model kalibrasyonu, Go ile ağ geçidi geliştirme
 - 🤝 **İşbirliği:** Açık kaynak öğrenci projeleri ve topluluk çalışmaları
 - 📫 **Bana ulaşın:** [polattimuresmanur@gmail.com](mailto:polattimuresmanur@gmail.com)
 - 💼 **LinkedIn:** [linkedin.com/in/esmanurpolattimur](https://www.linkedin.com/in/esmanurpolattimur/)
+
+---
+
+## 📌 Öne Çıkan Projeler
+
+| Proje | Açıklama | Teknoloji |
+|---|---|---|
+| 🛡️ [**kvkk-kalkan**](https://github.com/esmanurpolattimur/kvkk-kalkan) | Türkçe öncelikli KVKK güvenlik ağ geçidi: LLM'e giden kişisel veriyi checksum doğrulamalı tespit eder, maskeler ve denetler | Go |
+| ⚓ [**MARGUARD**](https://github.com/esmanurpolattimur/MARGUARD) | Köprüüstü yapay zekâ asistanları için AIS/NAVTEX/VHF talimat enjeksiyonu denetim katmanı | Python |
+| 📡 [**FirsatRadarAI**](https://github.com/esmanurpolattimur/FirsatRadarAI) | Hackathon, staj, hibe ve burs fırsatlarını profile göre gerekçeli puanlayan masaüstü asistanı (v1.0.0) | Python |
+| 🤖 [**LUPUS**](https://github.com/esmanurpolattimur/LUPUS) | ARC'27 LUPUS rover yazılımı — ArUco işaretçi ve Mors kodu okuma | Python, OpenCV |
+| 🎓 [**KTUN-AI-CHATBOT**](https://github.com/esmanurpolattimur/KTUN-AI-CHATBOT) | Üniversite içeriği üzerinde Türkçe RAG chatbotu (BM25 + retrieval) | Python |
+| 💞 [**love-counter**](https://github.com/esmanurpolattimur/love-counter) | Çiftlerin birlikte geçirdiği zamanı sayan Flutter mobil uygulaması | Dart, Flutter |
 
 ---
 
@@ -39,9 +55,11 @@ gerçekten kullandığı bir arayüze koymak. Bu yüzden hem model tarafını he
 
 ### Odak Alanları
 
+- 🛡️ **Yapay Zekâ Güvenliği** (prompt injection, PII maskeleme)
 - 🧠 **Yapay Zeka** ve Derin Öğrenme
 - 📈 **Makine Öğrenmesi** ve Veri Bilimi
 - 🛰️ **Uzaktan Algılama** ve Uydu Görüntü Analizi
+- 👁️ **Görsel-Dil Modelleri** ve güvenilirlik
 - 🔍 **RAG** ve Bilgi Erişimi (BM25, retrieval)
 - 📱 **Mobil Uygulama Geliştirme** (Flutter/Dart)
 - 🌐 **Arka Uç Geliştirme** (FastAPI/Node.js)
@@ -66,6 +84,8 @@ gerçekten kullandığı bir arayüze koymak. Bu yüzden hem model tarafını he
 
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Go" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
   <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart" />
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
   <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" />
@@ -78,7 +98,9 @@ gerçekten kullandığı bir arayüze koymak. Bu yüzden hem model tarafını he
   <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
   <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
   <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
+  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV" />
   <img src="https://img.shields.io/badge/Computer%20Vision-6E44FF?style=for-the-badge" alt="Computer Vision" />
+  <img src="https://img.shields.io/badge/LLM%20Security-B31B1B?style=for-the-badge" alt="LLM Security" />
   <img src="https://img.shields.io/badge/RAG%20%2F%20BM25-0F9D8C?style=for-the-badge" alt="RAG / BM25" />
 </p>
 
