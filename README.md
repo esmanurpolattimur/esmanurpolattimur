@@ -9,7 +9,7 @@
   </a>
 </p>
 
-<p align="center"><b>Yapay zekâ güvenliği · LLM ajanları · uzaktan algılama</b></p>
+<p align="center"><b>Yapay zekâ güvenliği · LLM ajanları · uzaktan algılama · oyun geliştirme</b></p>
 
 ---
 
@@ -27,6 +27,7 @@ insanların gerçekten kullandığı araçlara dönüştürmek.
 - 🔬 **Araştırma:** Dağılım kaymasında risk tetiklemeli seçici tahmin (TÜBİTAK 2209-A), görsel-dil modellerinde uzamsal çelişki tespiti
 - 🛰️ **Uzaktan algılama:** Sentinel-2 zaman serileriyle ürün sınıflandırması ve model güvenilirliği
 - 🤖 **Robotik:** ARC'27 LUPUS rover takımı — ArUco ve Mors okuma
+- 🎮 **Oyun:** Tarayıcıda açılan 2D ve 3D oyunlar — Godot, Three.js, Flutter
 - 🧠 **Şu anda öğrendiğim konular:** LLM ajanları, honeypot tasarımı, model kalibrasyonu, Go ile ağ geçidi geliştirme
 - 🤝 **İşbirliği:** Açık kaynak öğrenci projeleri ve topluluk çalışmaları
 - 📫 **Bana ulaşın:** [polattimuresmanur@gmail.com](mailto:polattimuresmanur@gmail.com)
@@ -40,9 +41,20 @@ insanların gerçekten kullandığı araçlara dönüştürmek.
 |---|---|---|
 | 🛡️ [**kvkk-kalkan**](https://github.com/esmanurpolattimur/kvkk-kalkan) | Türkçe öncelikli LLM güvenlik ağ geçidi: kişisel veriyi (TCKN, IBAN, ad, adres) modele gitmeden maskeler, cevapta geri koyar. OpenAI, Claude ve MCP uyumlu, tek binary | Go |
 | ⚓ **MARGUARD** 🔒 | Köprüüstü yapay zekâ asistanları için AIS/NAVTEX/VHF talimat enjeksiyonu denetim katmanı: gemiye gelen telsiz ve seyir mesajlarındaki gizli talimatları yakalar | Python |
-| 📡 [**FirsatRadarAI**](https://github.com/esmanurpolattimur/FirsatRadarAI) | Hackathon, staj, hibe ve burs fırsatlarını profile göre gerekçeli puanlayan masaüstü asistanı (v1.0.0) | Python |
+| 📡 [**FirsatRadarAI**](https://github.com/esmanurpolattimur/FirsatRadarAI) | Hackathon, staj, hibe ve burs fırsatlarını profile göre gerekçeli puanlayan masaüstü asistanı (v1.2.0) | Python |
 | 🤖 [**LUPUS**](https://github.com/esmanurpolattimur/LUPUS) | ARC'27 LUPUS rover yazılımı — ArUco işaretçi ve Mors kodu okuma | Python, OpenCV |
 | 💞 [**love-counter**](https://github.com/esmanurpolattimur/love-counter) | Çiftlerin birlikte geçirdiği zamanı sayan Flutter mobil uygulaması | Dart, Flutter |
+
+### 🎮 Oyunlar
+
+Hepsi tarayıcıda açılır, kurulum gerekmez.
+
+| Oyun | Açıklama | Teknoloji | Oyna |
+|---|---|---|---|
+| 🏔️ [**Karlı Geçit: Offroad**](https://github.com/esmanurpolattimur/karli-offroad) | Karlı ve çamurlu bir dağda 4x4 sürüşü; arazi, araç ve sesler tamamen kodla üretiliyor | TypeScript, Three.js, Rapier | [▶️ Oyna](https://esmanurpolattimur.github.io/karli-offroad/) |
+| 💆 [**Atelier**](https://github.com/esmanurpolattimur/kuafor) | Maske, kaş, kirpik ve makyaj adımlarıyla rahatlatıcı cilt bakımı simülasyonu | Godot, Blender | [▶️ Oyna](https://esmanurpolattimur.github.io/kuafor/) |
+| 🍰 [**Tatlı Durağı**](https://github.com/esmanurpolattimur/tatli-duragi) | Eski bir tramvayda tatlı dükkânı işlettiğin sakin bir oyun | Dart, Flutter | [▶️ Oyna](https://esmanurpolattimur.github.io/tatli-duragi/) |
+| 🎨 [**Sayılarla Boyama**](https://github.com/esmanurpolattimur/sayilarla-boyama) | Sayılarla boyama oyunu | TypeScript, Canvas 2D | [▶️ Oyna](https://esmanurpolattimur.github.io/sayilarla-boyama/) |
 
 ### 🔒 Geliştirme Aşamasında
 
@@ -52,13 +64,7 @@ insanların gerçekten kullandığı araçlara dönüştürmek.
 
 ---
 
-## 🧠 İlgi Alanları ve İstatistikler
-
-<table>
-<tr>
-<td valign="top" width="48%">
-
-### Odak Alanları
+## 🧠 İlgi Alanları
 
 - 🛡️ **Yapay Zekâ Güvenliği** (prompt injection, honeypot, PII maskeleme)
 - 🕵️ **LLM Ajanları** (mevzuat takibi, otomasyon)
@@ -67,20 +73,10 @@ insanların gerçekten kullandığı araçlara dönüştürmek.
 - 🛰️ **Uzaktan Algılama** ve Uydu Görüntü Analizi
 - 👁️ **Görsel-Dil Modelleri** ve güvenilirlik
 - 🔍 **RAG** ve Bilgi Erişimi (BM25, retrieval)
+- 🎮 **Oyun Geliştirme** (Godot, Three.js)
 - 📱 **Mobil Uygulama Geliştirme** (Flutter/Dart)
 - 🌐 **Arka Uç Geliştirme** (FastAPI/Node.js)
 - 🤝 **Açık Kaynak** İşbirliği
-
-</td>
-<td valign="top" width="52%">
-
-### En Popüler Diller
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=esmanurpolattimur&layout=donut&hide_border=true&langs_count=6&theme=transparent" alt="En çok kullanılan diller" />
-
-</td>
-</tr>
-</table>
 
 ---
 
@@ -114,6 +110,9 @@ insanların gerçekten kullandığı araçlara dönüştürmek.
 
 <p>
   <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter" />
+  <img src="https://img.shields.io/badge/Godot-478CBF?style=for-the-badge&logo=godotengine&logoColor=white" alt="Godot" />
+  <img src="https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white" alt="Three.js" />
+  <img src="https://img.shields.io/badge/Blender-E87D0D?style=for-the-badge&logo=blender&logoColor=white" alt="Blender" />
   <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
   <img src="https://img.shields.io/badge/Sentinel--2%20%2F%20GEE-4285F4?style=for-the-badge&logo=googleearth&logoColor=white" alt="Sentinel-2 / Google Earth Engine" />
@@ -134,6 +133,5 @@ insanların gerçekten kullandığı araçlara dönüştürmek.
 ## 📊 GitHub İstatistikleri
 
 <p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=esmanurpolattimur&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&theme=transparent" alt="GitHub istatistikleri" />
-  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=esmanurpolattimur&hide_border=true&theme=transparent" alt="Seri istatistikleri" />
+  <img height="165" src="https://streak-stats.demolab.com/?user=esmanurpolattimur&hide_border=true&theme=transparent" alt="Seri istatistikleri" />
 </p>
