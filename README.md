@@ -52,6 +52,7 @@ Hepsi tarayıcıda açılır, kurulum gerekmez.
 | Oyun | Açıklama | Teknoloji | Oyna |
 |---|---|---|---|
 | 🏔️ [**Karlı Geçit: Offroad**](https://github.com/esmanurpolattimur/karli-offroad) | Karlı ve çamurlu bir dağda 4x4 sürüşü; arazi, araç ve sesler tamamen kodla üretiliyor | TypeScript, Three.js, Rapier | [▶️ Oyna](https://esmanurpolattimur.github.io/karli-offroad/) |
+| 💅 **Gloss & Gel** | Gerçekçi 3D tırnak bakımı ve tasarımı oyunu: renk, süsleme, fotoğraf ve paylaşım | TypeScript, Three.js, Blender | [▶️ Oyna](https://esmanurpolattimur.github.io/gloss-and-gel/) |
 | 💆 [**Atelier**](https://github.com/esmanurpolattimur/kuafor) | Maske, kaş, kirpik ve makyaj adımlarıyla rahatlatıcı cilt bakımı simülasyonu | Godot, Blender | [▶️ Oyna](https://esmanurpolattimur.github.io/kuafor/) |
 | 🍰 [**Tatlı Durağı**](https://github.com/esmanurpolattimur/tatli-duragi) | Eski bir tramvayda tatlı dükkânı işlettiğin sakin bir oyun | Dart, Flutter | [▶️ Oyna](https://esmanurpolattimur.github.io/tatli-duragi/) |
 | 🎨 [**Sayılarla Boyama**](https://github.com/esmanurpolattimur/sayilarla-boyama) | Sayılarla boyama oyunu | TypeScript, Canvas 2D | [▶️ Oyna](https://esmanurpolattimur.github.io/sayilarla-boyama/) |
